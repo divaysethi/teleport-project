@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+
+# Source PDF for the take-home; not part of the deliverable.
+GenAI_RAG_VectorSearch_Assessment.pdf
